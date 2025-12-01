@@ -1,6 +1,6 @@
 <?php 
 // KONEKSI DATABASE DENGAN ERROR HANDLING
-$host = "localhost:4306";
+$host = "localhost";
 $user = "root";
 $password = "";
 $dbname = "beauty";
@@ -10,6 +10,7 @@ $conn = mysqli_connect($host, $user, $password, $dbname);
 if (!$conn) {
     die("Koneksi database gagal: " . mysqli_connect_error());
 }
+
 
 // FUNCTION UTAMA DENGAN ERROR HANDLING
 function query($query) {
